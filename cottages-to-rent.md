@@ -1,0 +1,1 @@
+<a href="http://cottagedealsontario.strikingly.com">cottages to rent</a>
